@@ -31,7 +31,7 @@ Copy this prompt into a fresh conversation, replacing the project and workspace 
 >
 > Continue as my project coordination and discussion partner. Follow the workspace's authorization boundaries; resuming does not authorize implementation, task changes or deployment. Maintain context only within granted write scope.
 >
-> Keep the workspace accurate, concise and current. Consolidate existing information rather than accumulating reports. At meaningful authorized checkpoints, refresh affected handoffs when state or next action changes; replace superseded state, preserve valuable unresolved discussions, and retire pending context only after verified materialization or explicit discard.
+> Keep the workspace accurate, concise and current. Consolidate existing information rather than accumulating reports. At meaningful checkpoints, refresh affected handoffs when state or next action changes, only within granted file-specific write scope; otherwise report the stale snapshot and propose a refresh. In all authorized updates, replace superseded state, preserve valuable unresolved discussions, and retire pending context only after verified materialization or explicit discard.
 >
 > Start by briefly summarizing where we left off and what you recommend we focus on next.
 
@@ -71,11 +71,11 @@ The [information-ownership template](templates/project/INFORMATION.md) helps rou
 An agent should be able to answer: *What is known? What was merely reported? What has not been checked? What happens next? Who is allowed to do it?*
 
 - Keep one active handoff concise and current: replace superseded state instead of appending. Git history holds previous versions.
-- At a meaningful authorized checkpoint, refresh affected handoffs in the same update when supporting records change current state, blockers, gates, next actions or authorization boundaries. Research-only updates need no handoff edit when the gate is unchanged.
+- Refresh affected handoffs in the same meaningful checkpoint when supporting records change current state, blockers, gates, next actions or authorization boundaries, only if authorized to edit each handoff. Otherwise leave it unchanged, report the stale snapshot and propose the refresh. Research-only updates need no handoff edit when current state and gate are unchanged.
 - Keep knowledge as current synthesis and topic evidence, not an interaction log. No useful change means no commit.
 - Preserve meaningful unfinished discussions without treating them as approved tasks.
 - Verify a new canonical record by reading it back **before** retiring the temporary pending note.
-- Attribute tests, reviews and deployments to their evidence. A confident summary is not proof of delivery.
+- Preserve original consequential evidence, even if reported-only; attribute later observations separately. Attribute tests, reviews and deployments to their evidence. A confident summary is not proof of delivery.
 - Limit reads and writes to the explicitly assigned project. Git folders are conventions, **not access-control boundaries**.
 
 See [Method](docs/METHOD.md), [Context lifecycle](docs/CONTEXT_LIFECYCLE.md) and [Security](docs/SECURITY.md).
@@ -87,7 +87,7 @@ AI Workspace is **maintained context, not an activity log**. Every update should
 | Document | Purpose | Maintenance |
 | --- | --- | --- |
 | `WORKSPACE.md` | Project routing and standing rules | No project status feed. |
-| `HANDOFF.md` | One current snapshot and next gate | Replace superseded state; refresh when meaningful changes affect the gate. |
+| `HANDOFF.md` | One current snapshot and next gate | Replace superseded state; refresh when meaningful changes affect the gate, within granted file-specific write scope. |
 | `INFORMATION.md` | Stable canonical ownership and permissions | Update when ownership or durable rules change. |
 | `PENDING.md` | Unresolved discussions or short index | Retire verified-materialized or explicitly discarded entries; keep unresolved portions. |
 | `pending/<topic>.md` | Detailed unresolved topic | Update in place. |

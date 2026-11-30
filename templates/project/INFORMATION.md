@@ -4,12 +4,12 @@
 
 | Category | Canonical destination | Notes / permission gate |
 | --- | --- | --- |
-| Ideas | <issue tracker, or `IDEAS.md`> | <Who may register or triage?> |
-| Decisions | <ADRs, tracker, or `DECISIONS.md`> | <Who approves decisions?> |
-| Tasks / acceptance | <tracker, or project-selected local record> | <Who creates/changes statuses?> |
-| Research / knowledge | <project docs or `knowledge/`> | <Authoritative versus exploratory?> |
-| Test/review evidence | <controlled evidence store or `evidence/`> | <Provenance and access restrictions?> |
-| Live/runtime state | <operational system or not applicable> | <Never infer from handoff> |
+| Ideas | &lt;issue tracker, or `IDEAS.md`&gt; | &lt;Who may register or triage?&gt; |
+| Decisions | &lt;ADRs, tracker, or `DECISIONS.md`&gt; | &lt;Who approves decisions?&gt; |
+| Tasks / acceptance | &lt;tracker, or project-selected local record&gt; | &lt;Who creates/changes statuses?&gt; |
+| Research / knowledge | &lt;project docs or `knowledge/`&gt; | &lt;Authoritative versus exploratory?&gt; |
+| Test/review evidence | &lt;controlled evidence store or `evidence/`&gt; | &lt;Provenance and access restrictions?&gt; |
+| Live/runtime state | &lt;operational system or not applicable&gt; | &lt;Never infer from handoff&gt; |
 
 **Always local to AI Workspace unless explicitly replaced:** `HANDOFF.md` (current coordination) and, when needed, `PENDING.md` or `pending/` (unmaterialized conversation context). Neither is a substitute for canonical records.
 

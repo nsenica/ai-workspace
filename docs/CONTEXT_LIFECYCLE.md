@@ -65,9 +65,9 @@ After an authorized explicit discard, retire provisional context; optionally rec
 ## Consolidate active context and maintain freshness
 
 - Replace the handoff's previous current state rather than recording every transition. Preserve still-relevant uncertainty, rationale and links.
-- At a meaningful authorized checkpoint, if any supporting record changes a project's current state, blocker, gate, next actor/action or authorization boundary, refresh its handoff in the same update. In authorized cross-project work, update each affected handoff with its own state and permitted pointers. If writes are outside scope, report the stale snapshot and propose the refresh. Research-only changes that do not affect the current gate need no handoff edit.
+- At a meaningful authorized context checkpoint, if a supporting record changes a project's current state, blocker, gate, next actor/action or authorization boundary, refresh its `HANDOFF.md` in the same update only when that file is within the granted write scope. For cross-project work, check authorization for each affected project and handoff separately. If a handoff edit is outside scope, including a file-specific restriction, leave it unchanged, report that it is stale and propose the refresh to an authorized actor. Technical writability is not authorization. Research-only updates that do not affect the current state or next gate need no handoff edit.
 - Use `PENDING.md` as a concise index when several topics exist. Update detailed topic files in place. A confirmed task completion belongs in its canonical task record, not another pending entry.
-- Keep knowledge focused on current reusable findings and selectively retrievable topic evidence, not a chronological interaction log. Preserve dates, attribution, evidence limits and unique open questions. Historical evidence is not current instruction.
+- Keep knowledge focused on current reusable findings and selectively retrievable topic evidence, not a chronological interaction log. Preserve dates, attribution, evidence limits and unique open questions. Preserve original evidence including reported-only records; attribute later observations separately. Historical evidence is not current instruction.
 - If a historic note cannot be reconciled, retain its unresolved part or an explicitly open reconciliation item with topic pointers, exact prior revision and next check. A Git pointer does not prove canonical materialization. Review oversized active files against [document contracts](../STORAGE.md), not a deletion quota.
 
 A handoff mentions a pending topic only when it affects the next step or avoids likely context loss. When context is materialized, update that pointer if necessary rather than copying the new record.
@@ -79,7 +79,7 @@ A handoff mentions a pending topic only when it affects the next step or avoids 
 - Failure: external write appears successful but read-back unavailable; keep the note and uncertainty.
 - Already exists: reconcile rather than create a duplicate.
 - Discard: explicit owner disposition retires the discussion without inventing a task or approval.
-- Freshness: supporting evidence changes the next gate; replace the handoff in the same authorized update, but do not grant new execution authority.
+- Freshness: supporting evidence changes the next gate; replace the handoff in the same update if authorized to edit it. If only a supporting file is authorized, leave the handoff unchanged and report the stale snapshot and proposed refresh. Do not grant new execution authority.
 - No change: a routine confirmation or research-only detail that adds no durable value produces no commit.
 
 See the [fictional external example](../examples/sample-project/README.md), [multi-checkpoint maintenance exercise](../examples/local-only/MAINTENANCE.md) and [getting started](GETTING_STARTED.md).

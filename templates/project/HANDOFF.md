@@ -1,41 +1,41 @@
 # Project name — current handoff
 
 **Last checked:** YYYY-MM-DDTHH:MM:SSZ (or `not verified`)
-**Stage/gate:** <One sentence describing actual current stage, with source attribution>
-**Next actor/action:** <Who should do exactly what next>
-**Authorization boundary:** <Actions not approved; approvals needed>
+**Stage/gate:** &lt;One sentence describing actual current stage, with source attribution&gt;
+**Next actor/action:** &lt;Who should do exactly what next&gt;
+**Authorization boundary:** &lt;Actions not approved; approvals needed&gt;
 
 ## Authoritative systems
 
 | Domain | Authority | Last verified state |
 | --- | --- | --- |
-| Source | <repository/ref> | <commit or unverified> |
-| Tasks (if configured) | <designated task authority or not configured> | <status or unverified> |
-| Runtime (if relevant) | <service/host> | <observed state or not checked> |
+| Source | &lt;repository/ref&gt; | &lt;commit or unverified&gt; |
+| Tasks (if configured) | &lt;designated task authority or not configured&gt; | &lt;status or unverified&gt; |
+| Runtime (if relevant) | &lt;service/host&gt; | &lt;observed state or not checked&gt; |
 
 This file is coordination context; authoritative systems win when they differ.
 
 ## What matters now
 
-- **Confirmed:** <Facts reproduced or checked, with evidence links>
-- **Reported, not independently verified:** <Claims requiring verification>
-- **Unknown or blocked:** <Information unavailable, incomplete or needing decision>
+- **Confirmed:** &lt;Facts reproduced or checked, with evidence links&gt;
+- **Reported, not independently verified:** &lt;Claims requiring verification&gt;
+- **Unknown or blocked:** &lt;Information unavailable, incomplete or needing decision&gt;
 
 ## Next gate
 
-1. <Small, specific action and the actor permitted to perform it>
-2. <What evidence makes the next transition safe?>
-3. <Where to preserve the result?>
+1. &lt;Small, specific action and the actor permitted to perform it&gt;
+2. &lt;What evidence makes the next transition safe?&gt;
+3. &lt;Where to preserve the result?&gt;
 
 ## Durable pointers
 
 - `INFORMATION.md` — optional; if present, defines where ideas, decisions and tasks belong.
 - `PENDING.md` — optional; mention only when relevant to the next action.
-- <Links to relevant authoritative decisions, evidence, or research; omit placeholders when using this template.>
+- &lt;Links to relevant authoritative decisions, evidence, or research; omit placeholders when using this template.&gt;
 
 ## Do not
 
-- <Project-specific limits, e.g. no deployment or task state change without operator approval.>
-- <Avoid copying another project's material.>
+- &lt;Project-specific limits, e.g. no deployment or task state change without operator approval.&gt;
+- &lt;Avoid copying another project's material.&gt;
 
-**Maintenance:** Replace superseded state; do not stack dated reports or leave competing current summaries. When a supporting record changes the current state, blocker, gate, next actor/action or authorization boundary, refresh this handoff in the same authorized checkpoint. If writes are not authorized, report the stale snapshot and propose a change. Capture valuable unfinished discussions in pending context, not here; retire redundant pending text only after verified materialization or explicit discard. Keep evidence in its designated storage. Review against the soft thresholds in `STORAGE.md`, not a deletion quota.
+**Maintenance:** Replace superseded state; do not stack dated reports or leave competing current summaries. When a supporting record changes the current state, blocker, gate, next actor/action or authorization boundary, refresh this handoff in the same checkpoint only when this file is within granted write scope. If it is outside scope, leave it unchanged, report the stale snapshot and propose a refresh. Capture valuable unfinished discussions in pending context, not here; retire redundant pending text only after verified materialization or explicit discard. Keep evidence in its designated storage. Review against the soft thresholds in `STORAGE.md`, not a deletion quota.

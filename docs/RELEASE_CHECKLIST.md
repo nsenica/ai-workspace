@@ -21,7 +21,7 @@ Use this checklist for the initial public release **and** for future publication
 - [ ] Validate relative Markdown links and illustrative JSON/templates.
 - [ ] Test a fresh clone or template-derived **private** workspace with at least one fictional project, including optional `INFORMATION.md` and `PENDING.md`.
 - [ ] Ask a fresh read-only reviewer/agent to identify the next gate, reported vs verified claims and authorization boundaries without seeing the previous discussion.
-- [ ] In a disposable fictional workspace, test multiple authorized checkpoints: changed supporting finding and same-update handoff refresh, uncertain materialization retained, verified materialization retired, unrelated unresolved context preserved and no-change checkpoint. Re-resume read-only.
+- [ ] In a disposable fictional workspace, test multiple authorized checkpoints: changed supporting finding and same-update handoff refresh, uncertain materialization retained, verified materialization retired, unrelated unresolved context preserved and no-change checkpoint. Re-resume read-only. Test a file-specific write restriction: a supporting record may change, but an out-of-scope handoff must remain byte-identical and be reported stale. Verify original reported-only evidence is preserved and subsequent reports are separately attributed.
 - [ ] Test upstream → private downstream adoption on disposable checkout(s), accounting for related and unrelated Git histories. Confirm local project files and stricter rules survive. Never push downstream commits upstream.
 - [ ] Review contribution expectations, security guidance and GitHub repository settings, including the template option if desired.
 

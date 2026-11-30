@@ -70,7 +70,7 @@ Do **not** push a private branch, merge private history upstream, upload private
 - The target private project index and handoffs remain intact.
 - No private content, logs, credentials or personal metadata enter public upstream.
 - New shared guidance is compatible with the private project's stricter scope rules.
-- A fresh read-only agent can identify the next safe gate for a sampled project. Test a meaningful authorized context update to ensure stale state is replaced and affected handoffs are refreshed without losing unresolved context.
+- A fresh read-only agent can identify the next safe gate for a sampled project. Test a meaningful authorized context update to ensure stale state is replaced and affected handoffs within granted write scope are refreshed without losing unresolved context. Verify that file-specific write restrictions are respected and stale snapshots outside scope are reported, not edited.
 - The only repository receiving the downstream integration is the intended **private** remote.
 
 See [Security](SECURITY.md) and [Getting started](GETTING_STARTED.md).

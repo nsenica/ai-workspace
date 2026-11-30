@@ -43,7 +43,7 @@ Later, if an authorized actor writes the idea or decision to its designated stor
 
 1. Start with a known source/task revision or an explicitly local scope, and verify mutable facts through permitted channels.
 2. Work only within the current assignment; requesting a handoff is not permission to deploy or mutate a tracker.
-3. Replace superseded handoff state and preserve the next gate and relevant references. When a supporting record changes the current gate, refresh the affected handoff in the same authorized update. Do not mirror canonical records or accumulate chronological reports.
+3. Replace superseded handoff state and preserve the next gate and relevant references. When a supporting record changes the current gate, refresh the affected handoff in the same update only if authorized to edit that file; otherwise report the stale snapshot and propose a refresh. Do not mirror canonical records or accumulate chronological reports.
 4. Check the diff for confidentiality, attribution and permissions, commit to the intended **private** remote, and verify the published commit.
 5. Open a fresh read-only session; ask it to identify the next safe action and compare with the real authoritative system.
 
