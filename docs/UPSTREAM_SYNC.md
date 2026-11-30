@@ -60,7 +60,7 @@ For an **unrelated-history** private branch, `git merge --allow-unrelated-histor
 1. Describe the useful method or template improvement without copying real project context.
 2. Create a new branch from the **public** upstream, not from downstream history.
 3. Reimplement the generic change using synthetic examples and a privacy-safe author/committer identity.
-4. Review every staged file and every commit that will become public. A cherry-pick can preserve original author metadata, so do not treat cherry-picking private commits as safe by default.
+4. Review every staged file and every commit that will become public. Exclude real project names, internal paths, task identifiers and private evidence even if they seem harmless. A cherry-pick can preserve original author metadata, so do not treat cherry-picking private commits as safe by default.
 5. Open a focused public pull request for review.
 
 Do **not** push a private branch, merge private history upstream, upload private archives or enable an automated private-to-public sync.
@@ -70,7 +70,7 @@ Do **not** push a private branch, merge private history upstream, upload private
 - The target private project index and handoffs remain intact.
 - No private content, logs, credentials or personal metadata enter public upstream.
 - New shared guidance is compatible with the private project's stricter scope rules.
-- A fresh read-only agent can identify the next safe gate for a sampled project.
+- A fresh read-only agent can identify the next safe gate for a sampled project. Test a meaningful authorized context update to ensure stale state is replaced and affected handoffs are refreshed without losing unresolved context.
 - The only repository receiving the downstream integration is the intended **private** remote.
 
 See [Security](SECURITY.md) and [Getting started](GETTING_STARTED.md).

@@ -30,7 +30,7 @@ This file is coordination context; authoritative systems win when they differ.
 ## Durable pointers
 
 - `INFORMATION.md` — optional; if present, defines where ideas, decisions and tasks belong.
-- `PENDING.md` — optional; if present, mention only when the next action needs it.
+- `PENDING.md` — optional; mention only when relevant to the next action.
 - <Links to relevant authoritative decisions, evidence, or research; omit placeholders when using this template.>
 
 ## Do not
@@ -38,4 +38,4 @@ This file is coordination context; authoritative systems win when they differ.
 - <Project-specific limits, e.g. no deployment or task state change without operator approval.>
 - <Avoid copying another project's material.>
 
-**Maintenance:** Update this summary when the next gate, blocker, or actor changes. Capture valuable paused discussions in `PENDING.md` *before* materialization, not here. After verified materialization, remove redundant pending text and link to the canonical record only when the next action needs it. Do not stack dated full reports; keep evidence in designated storage.
+**Maintenance:** Replace superseded state; do not stack dated reports or leave competing current summaries. When a supporting record changes the current state, blocker, gate, next actor/action or authorization boundary, refresh this handoff in the same authorized checkpoint. If writes are not authorized, report the stale snapshot and propose a change. Capture valuable unfinished discussions in pending context, not here; retire redundant pending text only after verified materialization or explicit discard. Keep evidence in its designated storage. Review against the soft thresholds in `STORAGE.md`, not a deletion quota.

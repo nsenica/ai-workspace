@@ -30,7 +30,7 @@ Authorize only the relevant project paths and systems. Separate repositories, cr
 
 ## Private downstream and public upstream
 
-- Public upstream contains generic guidance, synthetic examples and deliberately reviewed changes.
+- Public upstream contains generic guidance, synthetic examples and deliberately reviewed changes. Exclude real project references and identifiers, private repository names, internal paths and project evidence; do not use sanitized snippets of real handoffs as examples.
 - Private downstream contains real projects, handoffs, pending conversations, tasks, operational reports and evidence.
 - A public contribution must begin from **public upstream history**, not a private branch. Reauthor useful generic changes rather than blindly merging or cherry-picking private commits, which may retain private author metadata.
 - Inspect `git remote -v`, branch/head, staged diff, all commits to be published, and any pull-request base/head before publication.

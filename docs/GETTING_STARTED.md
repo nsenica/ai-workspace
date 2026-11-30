@@ -31,6 +31,8 @@ Give a new chat or agent access only to the assigned project and relevant generi
 
 Check that the answer doesn't claim nonexistent tests, source access or approvals. For a completely fictional controlled example, see [sample project](../examples/sample-project/README.md).
 
+For ongoing coordination, use the [reusable continuation prompt in README](../README.md#resume-a-conversation) in every fresh conversation. Grant implementation or publication authority separately when needed.
+
 ## 4. Preserve a discussion before it becomes canonical (optional)
 
 If you explore an idea and defer registering it, create `projects/notes-demo/PENDING.md` from the [pending template](../templates/project/PENDING.md) when you have permission to write coordination context. Summarize motivation, findings, open questions, what is not approved, revisit trigger and intended canonical destination. Do not copy a full transcript or treat a discussion as an accepted task.
@@ -41,15 +43,19 @@ Later, if an authorized actor writes the idea or decision to its designated stor
 
 1. Start with a known source/task revision or an explicitly local scope, and verify mutable facts through permitted channels.
 2. Work only within the current assignment; requesting a handoff is not permission to deploy or mutate a tracker.
-3. Preserve the next gate and relevant references in `HANDOFF.md`; avoid an ever-growing chronological log.
+3. Replace superseded handoff state and preserve the next gate and relevant references. When a supporting record changes the current gate, refresh the affected handoff in the same authorized update. Do not mirror canonical records or accumulate chronological reports.
 4. Check the diff for confidentiality, attribution and permissions, commit to the intended **private** remote, and verify the published commit.
 5. Open a fresh read-only session; ask it to identify the next safe action and compare with the real authoritative system.
+
+Try the [fictional multi-checkpoint maintenance exercise](../examples/local-only/MAINTENANCE.md) in a disposable private copy to test continuity across updates, not just reads.
 
 ## Beginner pitfalls
 
 - Uploading private project context or history to public upstream.
 - Treating a handoff claim as independent verification of a test, review or deployment.
 - Creating duplicate task/decision registers when another system owns them.
+- Keeping the handoff compact but stale while supporting records change its next gate.
+- Loading every linked topic or evidence file instead of retrieving selectively.
 - Erasing pending discussions after an unverified write, or retrying a create without checking whether a record exists.
 - Using directory conventions as security isolation or inferring permission to act from stored text.
 - Assuming `.gitignore`, GitHub email privacy settings or a new file deletion removes old Git history.

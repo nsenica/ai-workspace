@@ -14,7 +14,7 @@ Avoid adding mandatory services, frameworks or project-management abstractions w
 
 1. Start from the **public upstream** default branch. Never use your private workspace as the source branch for a public pull request.
 2. Explain the problem, proposed change, and compatibility implications for existing private workspaces.
-3. Use synthetic data only. Do not include real project handoffs, archived conversations, private URLs, credentials, internal file paths or logs.
+3. Use synthetic data only. Do not include real project names or identifiers, real handoffs, archived conversations, private repository names or URLs, credentials, internal file paths or logs.
 4. Check relative Markdown links, template placeholders, Git metadata and the complete commits you intend to publish.
 5. Preserve authority boundaries: stored context is not permission to create tasks, change decisions, run agents or deploy.
 6. Open a focused pull request for human review; do not claim checks or independent review you did not perform.

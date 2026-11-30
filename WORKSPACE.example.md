@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | Fictional demo (replace this row) | [HANDOFF](examples/sample-project/HANDOFF.md) | [INFORMATION](examples/sample-project/INFORMATION.md) | Fictional tracker, unavailable |
 
-Replace the demo row with a real project under `projects/<slug>/` as you create it. The example above is intentionally browsable before setup.
+Replace the demo row with a real project under `projects/<slug>/` as you create it. The example above is intentionally browsable before setup. This index routes projects and records standing rules; it is not a live project-status report.
 
 ## Local boundaries
 
@@ -19,6 +19,6 @@ Replace the demo row with a real project under `projects/<slug>/` as you create 
 
 ## Optional integrations
 
-For each project, use optional `INFORMATION.md` to route ideas, decisions, tasks, and research by category. Projects without an external tracker may designate AI Workspace as canonical for some categories. `PENDING.md` is for valuable **not-yet-materialized** conversation context in either case.
+Use optional `INFORMATION.md` to route ideas, decisions, tasks and research by category. Projects without an external tracker may designate AI Workspace as canonical for some categories. `PENDING.md` is for valuable not-yet-materialized context in either case. Put current project state in its own handoff.
 
-List only **safe references** to the real task tracker, source repository or evidence store. Do not record API tokens, login details, personal paths or secrets here.
+List only safe references to the real task tracker, source repository or evidence store. Do not record API tokens, login details, personal paths or secrets here.

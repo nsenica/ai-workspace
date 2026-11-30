@@ -19,6 +19,24 @@ It's a **method and collection of Markdown templates**, not an app to install. N
 
 For exact setup steps and an exercise, see [Getting started](docs/GETTING_STARTED.md) and the [fictional handoff example](examples/sample-project/README.md).
 
+## Resume a conversation
+
+Copy this prompt into a fresh conversation, replacing the project and workspace placeholders. The workspace location may be an accessible repository URL or local path; specify a branch or revision when needed. Configure actual access separately. Omit optional files if the project does not use them.
+
+> Let's continue our work on **[PROJECT]** using AI Workspace at **[WORKSPACE LOCATION]**.
+>
+> Read the workspace instructions, project index, current handoff and information-ownership map. Consult pending discussions and supporting knowledge only where relevant.
+>
+> Establish our current state, outstanding decisions, blockers and next steps. Verify relevant mutable facts against their authoritative sources where access permits; distinguish verified, reported and unknown information.
+>
+> Continue as my project coordination and discussion partner. Follow the workspace's authorization boundaries; resuming does not authorize implementation, task changes or deployment. Maintain context only within granted write scope.
+>
+> Keep the workspace accurate, concise and current. Consolidate existing information rather than accumulating reports. At meaningful authorized checkpoints, refresh affected handoffs when state or next action changes; replace superseded state, preserve valuable unresolved discussions, and retire pending context only after verified materialization or explicit discard.
+>
+> Start by briefly summarizing where we left off and what you recommend we focus on next.
+
+For a first read-only exercise, add **"Remain read-only; do not modify the workspace, initiate implementation, change tasks or deploy anything."** The detailed [agent instructions](AGENTS.md) and [storage contracts](STORAGE.md) still govern the work.
+
 ## A typical private workspace
 
 ```text
@@ -48,17 +66,35 @@ The [information-ownership template](templates/project/INFORMATION.md) helps rou
 
 ## The working rhythm
 
-**Resume → Verify → Work within scope → Preserve → Publish and verify → Hand off.**
+**Resume → Verify → Work within scope → Consolidate → Publish and verify → Hand off.**
 
 An agent should be able to answer: *What is known? What was merely reported? What has not been checked? What happens next? Who is allowed to do it?*
 
-- Keep the active handoff concise and current. Git history holds previous versions.
+- Keep one active handoff concise and current: replace superseded state instead of appending. Git history holds previous versions.
+- At a meaningful authorized checkpoint, refresh affected handoffs in the same update when supporting records change current state, blockers, gates, next actions or authorization boundaries. Research-only updates need no handoff edit when the gate is unchanged.
+- Keep knowledge as current synthesis and topic evidence, not an interaction log. No useful change means no commit.
 - Preserve meaningful unfinished discussions without treating them as approved tasks.
 - Verify a new canonical record by reading it back **before** retiring the temporary pending note.
 - Attribute tests, reviews and deployments to their evidence. A confident summary is not proof of delivery.
 - Limit reads and writes to the explicitly assigned project. Git folders are conventions, **not access-control boundaries**.
 
 See [Method](docs/METHOD.md), [Context lifecycle](docs/CONTEXT_LIFECYCLE.md) and [Security](docs/SECURITY.md).
+
+## Maintain your workspace
+
+AI Workspace is **maintained context, not an activity log**. Every update should consider what it replaces, not just what it adds.
+
+| Document | Purpose | Maintenance |
+| --- | --- | --- |
+| `WORKSPACE.md` | Project routing and standing rules | No project status feed. |
+| `HANDOFF.md` | One current snapshot and next gate | Replace superseded state; refresh when meaningful changes affect the gate. |
+| `INFORMATION.md` | Stable canonical ownership and permissions | Update when ownership or durable rules change. |
+| `PENDING.md` | Unresolved discussions or short index | Retire verified-materialized or explicitly discarded entries; keep unresolved portions. |
+| `pending/<topic>.md` | Detailed unresolved topic | Update in place. |
+| `knowledge/<topic>.md` | Reusable research synthesis and evidence | Maintain conclusions, limitations and open questions; retrieve selectively. |
+| `IDEAS.md` / `DECISIONS.md` | Canonical registers when designated | Do not mirror external records. |
+
+Only create additional files when useful. See [document contracts and soft review thresholds](STORAGE.md); the targets are review prompts, not quotas. Try the [fictional multi-checkpoint maintenance exercise](examples/local-only/MAINTENANCE.md) to practice updating a gate and retiring a pending note without losing unique unresolved context.
 
 ## What is included?
 
@@ -71,8 +107,8 @@ See [Method](docs/METHOD.md), [Context lifecycle](docs/CONTEXT_LIFECYCLE.md) and
 
 ## Scope, maturity and contributions
 
-**v0.1 foundation:** documentation-first and intentionally small. It has no automatic synchronization, agent orchestration, access isolation, approval enforcement or claim to verify external systems. Adopt the parts that serve your project, and confirm permissions in your actual tools.
+**v0.2 method — sustainable context and conversation continuity:** documentation-first and intentionally small. It has no automatic synchronization, agent orchestration, access isolation, approval enforcement or claim to verify external systems. Adopt the parts that serve your project, and confirm permissions in your actual tools.
 
-Use the [contribution guide](CONTRIBUTING.md) to propose generic improvements. Never include real handoffs, private repository history, credentials or confidential examples in a public contribution. Read the [release checklist](docs/RELEASE_CHECKLIST.md) before publishing a derivative workspace.
+Use the [contribution guide](CONTRIBUTING.md) to propose generic improvements. Never include real project names or identifiers, real handoffs, private repository references or history, internal paths, credentials or confidential evidence in a public contribution. Read the [release checklist](docs/RELEASE_CHECKLIST.md) before publishing a derivative workspace.
 
 Licensed under the [MIT License](LICENSE).

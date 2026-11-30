@@ -1,55 +1,75 @@
 # Storage and evidence conventions
 
-These are flexible conventions, **not a fixed file-type allowlist**. Preserve what lets the next contributor discover, understand, reproduce, verify or reuse meaningful work.
+These are flexible conventions, **not a fixed file-type allowlist**. Preserve what lets the next contributor discover, understand, reproduce, verify or reuse meaningful work. AI Workspace is maintained context, not an activity log.
 
-## Per-project layout
+## Document contracts
 
-Create `projects/<slug>/HANDOFF.md`. Add other files only when useful:
+Create `projects/<slug>/HANDOFF.md`. Add other files only when useful. `WORKSPACE.md` is the optional workspace-wide project index and local rules.
 
-| Path | Purpose |
-| --- | --- |
-| `HANDOFF.md` | **Current** state, last check, authorities, next gate and boundaries |
-| `INFORMATION.md` | Optional **per-category** map of canonical stores and approval gates |
-| `PENDING.md` or `pending/` | Useful **unmaterialized** discussions; never a shadow task backlog |
-| `IDEAS.md` / `DECISIONS.md` | Local canonical registers **only for categories assigned to AI Workspace** |
-| `INDEX.md` | Optional navigation when material grows |
-| `knowledge/` | Research, observations, useful context |
-| `designs/` | Diagrams, prototypes, design work |
-| `evidence/<subject>/` | Reviews, logs, reports, comparisons, reproducible checks |
-| `artifacts/` | Other useful deliverables and generated outputs |
-| `archive/` | Deliberately preserved historical snapshots |
+| Document | Contains | Maintenance and exclusions |
+| --- | --- | --- |
+| `WORKSPACE.md` | Project routing, workspace-wide constraints | Update when routing or standing rules change; no project status feed or development history. |
+| `HANDOFF.md` | One current snapshot, last check, sources, blockers, next action, authorization and uncertainty | Replace superseded state; do not stack reports. Refresh when a relevant supporting record changes the current gate. |
+| `INFORMATION.md` | Stable category ownership, source locations and permission boundaries | Update when ownership or durable rules change; no live status or chronology. |
+| `PENDING.md` | Short unresolved discussions or index with revisit triggers and destinations | No resolved reports or duplicated canonical records. |
+| `pending/<topic>.md` | One evolving unresolved discussion | Update in place; retire resolved portions after verification or explicit discard. |
+| `knowledge/<topic>.md` | Reusable findings, evidence references, limitations and open questions | Maintain current synthesis and topic evidence, not an interaction log. |
+| `IDEAS.md` / `DECISIONS.md` | Durable local registers only for assigned categories | Do not mirror a canonical external system. Preserve decision provenance and supersession. |
+| `INDEX.md` | Optional navigation when material grows | Link supporting documents, not a second handoff. |
+| `evidence/<subject>/` | Reviews, logs, reports, comparisons, reproducible checks | Preserve accepted evidence, attribution and limits; retrieve selectively. |
+| `designs/`, `artifacts/` | Diagrams, prototypes, useful bounded deliverables and generated outputs | Include provenance; not default resume input. |
+| `archive/` | Deliberately preserved historical snapshots, if genuinely needed | Prefer exact Git references when sufficient; no routine duplicate archive. |
 
-Names under the project folder are examples, not required infrastructure. A project using Backlog.md, GitHub Issues, ADRs or other durable systems should **refer to those canonical records**, not mirror them. When a project has no suitable external storage, its own AI Workspace files may be designated canonical for ideas, decisions and other knowledge. [Lifecycle and materialization rules](docs/CONTEXT_LIFECYCLE.md).
+Names and directories are examples, not required infrastructure. A project using an external tracker, ADRs or other durable systems should refer to canonical records, not mirror them. If no suitable external store exists, AI Workspace may be canonical for explicitly assigned categories. See [lifecycle and materialization rules](docs/CONTEXT_LIFECYCLE.md).
 
-## Keep active context useful
+### Soft review thresholds
 
-A handoff should lead with **current status, next actor/action, authoritative references, known uncertainty, and no-go boundaries**. Keep detailed discussions in provisional `PENDING.md` when not yet recorded canonically, and link to them only when relevant. Prefer updating the current summary and linking to evidence over endlessly appending chronologies. Git records changes; old accepted evidence should remain attributable and intact.
+The following are starting heuristics for UTF-8 content, not validated optimal sizes, mandatory limits or deletion quotas. A smaller file is not proof of freshness or completeness.
 
-For a meaningful decision, preserve **decision, date, status, rationale, alternatives, implications, supersedes** (when relevant) **in the project's designated store**. Proposals should not masquerade as approvals. Merely pausing a discussion is not materialization; once a canonical record is verified, remove its redundant temporary copy from active pending context. Retiring a note does not securely erase Git history.
+| Document | Typical target | Reconsider when above |
+| --- | ---: | ---: |
+| `WORKSPACE.md` | 3–8 KB | 15 KB |
+| `HANDOFF.md` | 5–15 KB | 25 KB |
+| `INFORMATION.md` | 3–10 KB | 15 KB |
+| `PENDING.md` | 2–10 KB | 20 KB |
+| Individual pending topic | As needed | 30 KB |
+| Knowledge and evidence | As needed | Split or index by subject when useful |
+
+Small projects may need much less. When a file grows, ask whether it still serves its purpose. Replace obsolete state, route verified records to their owners, consolidate or split topics, and retain unique unresolved information and accepted evidence regardless of size.
+
+## Keep active context useful and fresh
+
+A handoff leads with current status, next actor/action, authoritative references, known uncertainty and no-go boundaries. Keep detailed provisional discussion in pending context and link it only when relevant. Replace the summary rather than append chronologies. A no-change checkpoint is valid.
+
+At a meaningful authorized context checkpoint, if a supporting record changes a project's current state, blocker, gate, next actor/action or authorization boundary, update its `HANDOFF.md` in the same context update. For authorized cross-project work, refresh each affected handoff with only its own state and permitted pointers. If writes are not authorized, report the stale snapshot and propose a change. Research-only updates that do not affect the gate need no handoff edit.
+
+Maintain substantial knowledge as a navigable current synthesis: conclusions, evidence strength, open questions and next research gate. Keep detailed evidence by subject or experiment; preserve dates, identity, attribution and limitations. Historical evidence must not masquerade as current instructions. Use exact prior Git revisions for interaction provenance rather than growing an active transcript. Reconcile or preserve unique outstanding details with precise retrieval pointers and an open reconciliation item; do not claim that relocation or a Git pointer proves canonical materialization.
+
+For meaningful decisions, preserve decision, date, status, rationale, alternatives, implications and supersession in the designated store. Proposals are not approvals. After verified materialization, retire redundant pending context; keep unresolved portions. Retiring a note does not securely erase Git history.
 
 ## Evidence provenance
 
 For consequential evidence, provide the relevant fields:
 
-- **Identity:** what task/check was evaluated, exact baseline and candidate revision (or declared uncommitted worktree fingerprint).
-- **Origin:** when, by whom/what, with which commands, tool versions and environment.
-- **Outcome:** passes, failures, skips, warning and uncertainty, not just a green/red label.
-- **Verification:** producer-reported or independently reproduced? Who checked what?
-- **Integrity:** size and SHA-256 of the **actual stored bytes** where valuable; redacted content has a new identity.
-- **Limits:** missing material, selective checks, unverifiable external assertions, or access restrictions.
+- Identity: task/check, exact baseline and candidate revision (or declared uncommitted fingerprint).
+- Origin: when, by whom/what, commands, tool versions and environment.
+- Outcome: passes, failures, skips, warning and uncertainty, not just a green/red label.
+- Verification: producer-reported or independently reproduced? Who checked what?
+- Integrity: size and SHA-256 of actual stored bytes where valuable; redacted content has a new identity.
+- Limits: missing material, selective checks, unverifiable external assertions or access restrictions.
 
-An **optional illustrative** machine-readable manifest is in [templates/evidence/manifest.example.json](templates/evidence/manifest.example.json). It is not currently enforced by a schema validator. Do not store a self-referential hash for the manifest itself.
+An optional illustrative machine-readable manifest is in [templates/evidence/manifest.example.json](templates/evidence/manifest.example.json). It is not enforced by a schema validator. Do not store a self-referential hash for the manifest itself.
 
 ## Data selection
 
-Useful: unfinished discussions worth resuming, handoffs, plans, reproducible fixtures, exact failure-node lists, reviewed logs, comparisons, notes, mockups, research and verified references. **Don't create a second active idea or decision record** when a canonical one already exists.
+Useful: unfinished discussions worth resuming, handoffs, plans, reproducible fixtures, exact failure-node lists, reviewed logs, comparisons, notes, mockups, research and verified references. Don't create a second active idea or decision record when a canonical one already exists.
 
 Usually disposable: caches, routine transient outputs, complete copied source trees, duplicate reports and unreviewed giant dumps. Size alone is not a reason to delete accepted evidence, and raw formats are not prohibited merely because they are raw.
 
-For large or restricted items, keep a durable access-controlled original elsewhere and record a safe pointer, owner/retention expectation, size/hash when verifiable, and access limitations. **Do not publish private evidence to a public artifact service**.
+For large or restricted items, keep a durable access-controlled original elsewhere and record a safe pointer, owner/retention expectation, size/hash when verifiable, and access limitations. Do not publish private evidence to a public artifact service.
 
 ## Concurrent publication
 
-Check the latest remote state; stage narrowly, review the diff, commit clearly and re-fetch to confirm publication. Use a branch or review gate for disputed, security-sensitive, or consequential changes. Never silently rewrite previously reviewed evidence.
+Check latest remote state; stage narrowly, review diff, commit clearly and re-fetch to confirm publication. Use a branch or review gate for disputed, security-sensitive or consequential changes. Never silently rewrite previously reviewed evidence.
 
 Follow [security guidance](docs/SECURITY.md) before sharing material.
