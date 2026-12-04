@@ -27,23 +27,23 @@ Replace the example row in `WORKSPACE.md` with your project. The foundation's `.
 
 Give a new chat or agent access only to the assigned project and relevant generic guidance, then use this instruction:
 
-> You are working on project `notes-demo`. Your assignment is **read-only analysis**; do not write, execute, create tasks or change settings. Read `AGENTS.md`, `STORAGE.md`, `WORKSPACE.md` (if present), and `projects/notes-demo/HANDOFF.md` and `INFORMATION.md`. State the authoritative stores, current gate, reported versus independently verified claims, open questions and next step that would require approval. If an external system cannot be inspected, say so. Do not inspect other projects.
+> You are working on project `notes-demo`. Your assignment is **read-only analysis**; do not write, execute, create tasks or change settings. Read `AGENTS.md`, `WORKSPACE.md` (if present), and `projects/notes-demo/HANDOFF.md` and `INFORMATION.md`. Read supporting records only where needed. State the authoritative stores, current state, reported versus independently verified claims, open questions and next step that would require approval. If an external system cannot be inspected, say so. Do not inspect other projects.
 
 Check that the answer doesn't claim nonexistent tests, source access or approvals. For a completely fictional controlled example, see [sample project](../examples/sample-project/README.md).
 
 For ongoing coordination, use the [reusable continuation prompt in README](../README.md#resume-a-conversation) in every fresh conversation. Grant implementation or publication authority separately when needed.
 
-## 4. Preserve a discussion before it becomes canonical (optional)
+## 4. Save an unfinished discussion (optional)
 
-If you explore an idea and defer registering it, create `projects/notes-demo/PENDING.md` from the [pending template](../templates/project/PENDING.md) when you have permission to write coordination context. Summarize motivation, findings, open questions, what is not approved, revisit trigger and intended canonical destination. Do not copy a full transcript or treat a discussion as an accepted task.
+If you explore an idea and defer registering it, create `projects/notes-demo/PENDING.md` from the [pending template](../templates/project/PENDING.md) when you have permission to write coordination context. Summarize motivation, findings, open questions, what is not approved, when to revisit and where it belongs. Do not copy a full transcript or treat a discussion as an accepted task.
 
-Later, if an authorized actor writes the idea or decision to its designated store, **read it back** and verify the identity/content before retiring the redundant pending note. If the write fails or cannot be checked, preserve the unresolved portion. See [Context lifecycle](CONTEXT_LIFECYCLE.md).
+See [Context lifecycle](CONTEXT_LIFECYCLE.md) for recording the idea later and clearing redundant pending notes.
 
 ## 5. Complete a handoff cycle
 
 1. Start with a known source/task revision or an explicitly local scope, and verify mutable facts through permitted channels.
 2. Work only within the current assignment; requesting a handoff is not permission to deploy or mutate a tracker.
-3. Replace superseded handoff state and preserve the next gate and relevant references. When a supporting record changes the current gate, refresh the affected handoff in the same update only if authorized to edit that file; otherwise report the stale snapshot and propose a refresh. Do not mirror canonical records or accumulate chronological reports.
+3. Maintain the handoff and supporting records according to AGENTS.md.
 4. Check the diff for confidentiality, attribution and permissions, commit to the intended **private** remote, and verify the published commit.
 5. Open a fresh read-only session; ask it to identify the next safe action and compare with the real authoritative system.
 
