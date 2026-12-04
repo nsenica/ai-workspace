@@ -27,7 +27,7 @@ Follow permissions given by the operator, including standing permissions explici
 
 ## Preserve evidence
 
-Keep original important evidence, even if only reported or unverified. Record later observations separately; do not overwrite originals or combine results from unknown runs or revisions. Respect access and retention restrictions. Identify the source, revision/run, producer, date, checks, environment, results, verifier and limits as relevant. A hash proves byte identity, not truth or approval. Do not silently change decisions; record supersession with its reason and source.
+Keep original important evidence files byte-for-byte unchanged, even if only reported or unverified. Record later observations in a separate file; never edit, overwrite or append to the original. Do not combine results from unknown runs or revisions. Respect access and retention restrictions. Identify the source, revision/run, producer, date, checks, environment, results, verifier and limits as relevant. A hash proves byte identity, not truth or approval. Do not silently change decisions; record supersession with its reason and source.
 
 ## Protect and publish
 
