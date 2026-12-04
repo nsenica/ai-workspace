@@ -17,9 +17,10 @@ This file is coordination context; authoritative systems win when they differ.
 
 ## What matters now
 
-- **Confirmed:** [Facts reproduced or checked, with evidence links]
-- **Reported, not independently verified:** [Claims requiring verification]
-- **Unknown or blocked:** [Information unavailable, incomplete or needing decision]
+- **Verified:** [Facts reproduced or checked, with evidence links]
+- **Reported:** [Claims requiring verification]
+- **Unknown:** [Facts not established]
+- **Blocked:** [Checks or actions that cannot currently proceed]
 
 ## Next gate
 
@@ -27,7 +28,7 @@ This file is coordination context; authoritative systems win when they differ.
 2. [What evidence makes the next transition safe?]
 3. [Where to preserve the result?]
 
-## Durable pointers
+## Relevant links
 
 - `INFORMATION.md` — optional; if present, defines where ideas, decisions and tasks belong.
 - `PENDING.md` — optional; mention only when relevant to the next action.

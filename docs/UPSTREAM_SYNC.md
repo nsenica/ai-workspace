@@ -74,3 +74,5 @@ Do **not** push a private branch, merge private history upstream, upload private
 - The only repository receiving the downstream integration is the intended **private** remote.
 
 See [Security](SECURITY.md) and [Getting started](GETTING_STARTED.md).
+
+When upstream removes or renames a guide, check local links before removing a downstream copy. Update only authorized links; if local references cannot be changed, keep a clearly marked compatibility pointer or report the remaining issue. Do not delete private records as part of a foundation update.

@@ -19,6 +19,6 @@ Replace the demo row with a real project under `projects/<slug>/` as you create 
 
 ## Optional integrations
 
-Use optional `INFORMATION.md` to route ideas, decisions, tasks and research by category. Projects without an external tracker may designate AI Workspace as canonical for some categories. `PENDING.md` is for valuable unfinished discussion context in either case. Put current project state in its own handoff.
+Use optional `INFORMATION.md` to route ideas, decisions, tasks and research by category. Projects without an external tracker may designate AI Workspace as the store for some categories. `PENDING.md` is for valuable unfinished discussion context in either case. Put current project state in its own handoff.
 
 List only safe references to the real task tracker, source repository or evidence store. Do not record API tokens, login details, personal paths or secrets here.

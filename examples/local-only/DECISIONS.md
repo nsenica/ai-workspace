@@ -1,6 +1,6 @@
-# Quiet Notes — fictional canonical decisions
+# Quiet Notes — fictional local decisions
 
-**Illustrative, not a real person's authorization.** This project's information map designates this file as its durable decisions store.
+**Illustrative, not a real person's authorization.** This project's information map designates this file as its decisions store.
 
 ## Decision D-001 — prefer readable local files
 

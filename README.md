@@ -61,7 +61,13 @@ projects/
     PENDING.md            # Optional: unfinished discussions
 ```
 
-Add other files only when useful. See [Storage](STORAGE.md) for file purposes and size guidance. [Method](docs/METHOD.md) describes the working rhythm.
+Add other files only when useful. See [Storage](STORAGE.md) for file purposes and size guidance.
+
+## Working rhythm
+
+**Resume → Verify → Work within scope → Consolidate → Publish and verify → Hand off.**
+
+Follow [AGENTS.md](AGENTS.md) for the operating rules. Try the fictional examples below in a disposable copy: a fresh read-only agent should identify the next action, sources, uncertainties and permission limits. Check actual exercise diffs before claiming a pass. Improve confusing instructions before adding automation.
 
 ## Explore the repository
 

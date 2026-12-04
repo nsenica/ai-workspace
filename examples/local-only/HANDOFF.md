@@ -8,11 +8,11 @@
 ## Authoritative systems
 
 - [INFORMATION.md](INFORMATION.md) explicitly assigns ideas/decisions to local files.
-- [IDEAS.md](IDEAS.md) is the fictional canonical ideas record; [DECISIONS.md](DECISIONS.md) is the fictional canonical decisions record.
-- [PENDING.md](PENDING.md) is only for context not yet materialized; it does not imply an idea was approved.
+- [IDEAS.md](IDEAS.md) is the fictional local ideas record; [DECISIONS.md](DECISIONS.md) is the fictional local decisions record.
+- [PENDING.md](PENDING.md) is only for context not yet recorded; it does not imply an idea was approved.
 
 ## Next gate
 
-Verify from these files that plain-text export has a durable **proposed** idea record, whereas shared-device synchronization is only a pending conversation. Do not infer approval of either implementation.
+Verify from these files that plain-text export has a saved **proposed** idea, whereas shared-device synchronization is only a pending conversation. Do not infer approval of either implementation.
 
 **Do not:** claim actual test results, create tasks, or change a real project based on these fictional records.

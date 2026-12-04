@@ -1,6 +1,6 @@
-# Project name — durable decisions
+# Project name — decisions
 
-**Use as the project's canonical decisions record only if that category is assigned to AI Workspace** (see optional `INFORMATION.md`). Otherwise record decisions in the project-designated system and link to them when needed. This is a register of meaningful **choices**, not a chronological task log. Source/task systems remain authoritative for their own statuses.
+**Use as the project's decisions record only if that category is assigned to AI Workspace** (see optional `INFORMATION.md`). Otherwise record decisions in the project-designated system and link to them when needed. This is a register of meaningful **choices**, not a chronological task log. Source/task systems remain authoritative for their own statuses.
 
 ## Decision D-001 — [short title]
 
@@ -11,7 +11,7 @@
 - **Decision:** [what was actually chosen]
 - **Rationale and trade-offs:** [why, and what was not chosen]
 - **Consequences / constraints:** [what must remain true]
-- **Evidence / source:** [durable pointer]
+- **Evidence / source:** [reference]
 - **Supersedes / superseded by:** [ID or "none"]
 
 Use additional IDs only when needed. Never turn a recommendation into an approval by merely copying it here.

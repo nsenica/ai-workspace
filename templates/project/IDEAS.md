@@ -1,6 +1,6 @@
-# Project name — ideas (local canonical store)
+# Project name — ideas (local store)
 
-**Use only when the project's [information ownership](INFORMATION.md) designates AI Workspace as the durable destination for ideas.** This is different from `PENDING.md`: ideas here are intentionally recorded, not merely unfinished conversations. Recording an idea is **not** approving implementation.
+**Use only when the project's [information ownership](INFORMATION.md) designates AI Workspace as the store for ideas.** This is different from `PENDING.md`: ideas here are intentionally recorded, not merely unfinished conversations. Recording an idea is **not** approving implementation.
 
 ## Idea: [short title]
 

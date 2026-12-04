@@ -11,16 +11,16 @@ Create `projects/<slug>/HANDOFF.md`. Add other files as needed.
 | `WORKSPACE.md` | Project routing and standing local rules | Project status feed |
 | `HANDOFF.md` | Last check, current state, sources, uncertainty, blockers, next actor/action and permission limits | Dated reports or competing current summaries |
 | `INFORMATION.md` | Stable information owners, locations and permissions | Live task status |
-| `PENDING.md` | Unfinished discussions or an index with next checks and destinations | Completed reports or duplicate durable records |
+| `PENDING.md` | Unfinished discussions or an index with next checks and destinations | Completed reports or duplicate saved records |
 | `pending/<topic>.md` | One evolving unresolved topic | A full conversation transcript |
 | `knowledge/<topic>.md` | Current findings, evidence pointers, limits and open questions | Interaction logs |
-| `IDEAS.md` / `DECISIONS.md` | Local durable registers, only when designated | Mirroring external stores |
+| `IDEAS.md` / `DECISIONS.md` | Local registers, only when designated | Mirroring external stores |
 | `INDEX.md` | Navigation for supporting files | Another handoff |
 | `evidence/<subject>/` | Reviews, reports, logs and reproducible checks | Overwriting original evidence |
 | `designs/`, `artifacts/` | Useful deliverables, prototypes and outputs | Mandatory loading on every resume |
 | `archive/` | Historical snapshots when genuinely needed | Routine copies of Git history |
 
-Use [the lifecycle guide](docs/CONTEXT_LIFECYCLE.md) when moving pending information to a durable store. The handoff freshness rule lives in AGENTS.md.
+Use [the lifecycle guide](docs/CONTEXT_LIFECYCLE.md) when moving pending information to a designated store. The handoff freshness rule lives in AGENTS.md.
 
 ### Soft review thresholds
 
