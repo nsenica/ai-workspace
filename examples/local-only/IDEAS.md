@@ -5,7 +5,7 @@ This project deliberately uses AI Workspace as its ideas store. **Recording an i
 ## Idea: export notes as plain text
 
 - **Recorded:** illustrative date (fictional exercise)
-- **Status:** Proposed; intentionally saved as a saved idea
+- **Status:** Proposed; recorded as an idea
 - **Owner / decision authority:** Fictional project owner; no implementation approval recorded
 - **Motivation:** Users may want to back up or move their notes without proprietary formats.
 - **Outline:** Consider a plain-text export command.

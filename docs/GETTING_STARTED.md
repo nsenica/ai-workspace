@@ -19,7 +19,7 @@ cp templates/project/INFORMATION.md projects/notes-demo/INFORMATION.md
 cp WORKSPACE.example.md WORKSPACE.md
 ```
 
-Edit `projects/notes-demo/HANDOFF.md` so it explains the project's **real or deliberately fictional** current state, what has been checked, and the next safe action. If the project uses an external task tracker, make `INFORMATION.md` point to it rather than duplicating task records. If no external store exists, you may designate project-local `IDEAS.md` and `DECISIONS.md` as the designated stores for those categories. Don't treat those files as automatic authority to implement or approve anything.
+Edit `projects/notes-demo/HANDOFF.md` so it explains the project's **real or deliberately fictional** current state, what has been checked, and the next safe action. If the project uses an external task tracker, make `INFORMATION.md` point to it rather than duplicating task records. If no external store exists, you may designate project-local `IDEAS.md` and `DECISIONS.md` as the stores for those categories. Don't treat those files as automatic authority to implement or approve anything.
 
 Replace the example row in `WORKSPACE.md` with your project. The foundation's `.gitignore` excludes the root `WORKSPACE.md` by default to avoid accidental contribution upstream. You can deliberately track it in **your private repository** with `git add -f WORKSPACE.md` after reviewing the file and remote.
 

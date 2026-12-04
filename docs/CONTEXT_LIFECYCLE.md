@@ -14,7 +14,7 @@ Use the project's [information-ownership map](../templates/project/INFORMATION.m
 
 ## Capture a discussion
 
-Use `PENDING.md` or a topic file when a valuable conversation pauses, is handed over or risks being lost before saved recording. Summarize motivation, findings, alternatives, constraints, open questions, non-approvals, next check, destination and origin. Do not save routine acknowledgements or full transcripts.
+Use `PENDING.md` or a topic file when a valuable conversation pauses, is handed over or risks being lost before it is recorded in its designated store. Summarize motivation, findings, alternatives, constraints, open questions, non-approvals, next check, destination and origin. Do not save routine acknowledgements or full transcripts.
 
 A deferred idea already recorded in its designated store is not pending just because work is postponed. A discussion deferred before recording may still be pending. Age alone is not a reason to discard it.
 
@@ -34,7 +34,7 @@ Unfinished discussion → Pending note → Continue or pause
 3. Read back the saved record. Confirm its identity, content, status and publication as far as relevant and accessible. A report of a successful write or an unchecked draft is not enough.
 4. Remove only the part of the pending note that is confirmed redundant. Keep unrelated topics and remaining questions. Link to the saved record if useful for the next action.
 
-If a write fails, times out or cannot be confirmed, keep the unresolved note and disclose the gap. Search/read back before retrying to avoid duplicate records. If the owner explicitly authorizes discarding a discussion, remove the active note; preserve a reason in the decision store only if wanted and permitted. Removing active context does not securely delete Git history or other copies.
+If a write fails, times out or cannot be confirmed, keep the unresolved note and disclose the gap. Search/read back before retrying to avoid duplicate records. If the operator explicitly authorizes discarding a discussion, remove the active note; preserve a reason in the decision store only if wanted and permitted. Removing active context does not securely delete Git history or other copies.
 
 ## Keep current context small
 

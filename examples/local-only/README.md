@@ -4,7 +4,7 @@
 
 Unlike the [Note CLI example](../sample-project/README.md), **Quiet Notes** has no external idea or decision system.
 
-- [INFORMATION.md](INFORMATION.md) designates AI Workspace as the designated store for ideas, decisions and exploratory knowledge; it does not authorize implementation or create a task tracker.
+- [INFORMATION.md](INFORMATION.md) assigns AI Workspace as the store for ideas, decisions and exploratory knowledge; it does not authorize implementation or create a task tracker.
 - [IDEAS.md](IDEAS.md) contains a saved idea: plain-text export. It is proposed, not approved for implementation. There is no second pending copy of that idea.
 - [PENDING.md](PENDING.md) holds a different conversation: shared-device synchronization, paused and not yet registered as a saved idea.
 - [DECISIONS.md](DECISIONS.md) shows a fictional local design choice; its illustrative approval is not a real user's authorization.

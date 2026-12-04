@@ -1,6 +1,6 @@
 # Quiet Notes — fictional pending discussions
 
-**Not local ideas or approved tasks.** Synthetic example; no real source/meeting/approval exists.
+**Not recorded ideas or approved tasks.** Synthetic example; no real source/meeting/approval exists.
 
 ## Topic: shared-device synchronization
 
